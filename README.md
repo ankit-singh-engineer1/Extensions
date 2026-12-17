@@ -11,3 +11,4 @@ Install my browser extensions from the official stores:
 ## Microsoft Edge Add-ons
 
 - [Theme Studio for GitHub](https://microsoftedge.microsoft.com/addons/detail/theme-studio-for-github/mampjgnhhgmaejbgjjdmlepkdgcofhgj)
+- [Theme Studio for Claude](https://microsoftedge.microsoft.com/addons/detail/theme-studio-for-claude/mmbbcmhcbkkoepaihecikckoicoklfge)
